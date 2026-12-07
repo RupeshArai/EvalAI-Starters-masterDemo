@@ -1,1 +1,39 @@
-<p>Submit any blank file here to see a random number generated for your submission. If you get lucky, you might reach the top of the leaderboard.</p>
+<h3>Submission Format (<code>predictions.json</code>)</h3>
+<p>
+  Teams must submit a single <code>.json</code> file mapping each test <code>frame_id</code> (filename without <code>.jpg</code> extension) to a list of predicted bounding boxes in pixel coordinates <code>[x1, y1, x2, y2]</code> (top-left x, top-left y, bottom-right x, bottom-right y), along with the predicted <code>class</code> name and <code>confidence</code> score in <code>[0.0, 1.0]</code>.
+</p>
+
+<pre><code>{
+  "1676081017": [
+    {
+      "class": "autorickshaw",
+      "bbox": [415.86, 278.13, 578.19, 543.25],
+      "confidence": 0.94
+    },
+    {
+      "class": "motorcycle",
+      "bbox": [180.20, 310.50, 245.80, 430.10],
+      "confidence": 0.88
+    },
+    {
+      "class": "bus",
+      "bbox": [227.08, 347.57, 349.69, 481.51],
+      "confidence": 0.91
+    }
+  ],
+  "1676181028": [
+    {
+      "class": "tempo",
+      "bbox": [413.09, 276.26, 578.15, 545.43],
+      "confidence": 0.89
+    }
+  ]
+}
+</code></pre>
+
+<h3>Submission Policy</h3>
+<ul>
+  <li><strong>Maximum Submissions:</strong> Each registered team is strictly limited to <strong>3 total submissions</strong> across the entire Open Qualifier phase.</li>
+  <li><strong>Allowed File Type:</strong> <code>.json</code> only.</li>
+  <li><strong>Invalid Boxes:</strong> Zero-area or inverted boxes (<code>x2 &lt;= x1</code> or <code>y2 &lt;= y1</code>) and confidence values outside <code>[0.0, 1.0]</code> are automatically filtered out.</li>
+</ul>

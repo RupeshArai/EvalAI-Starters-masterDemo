@@ -1,1 +1,20 @@
-<p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."</p>
+<h3>Evaluation Metrics</h3>
+<p>
+  All submissions are automatically evaluated across all <strong>13 SANGRAH / CamFL target categories</strong> using COCO-style Intersection over Union (IoU) matching:
+</p>
+<ul>
+  <li><strong><code>mAP@0.5:0.95</code> (Primary Ranking Metric):</strong> Mean Average Precision averaged over 10 IoU thresholds from <code>0.50</code> to <code>0.95</code> in steps of <code>0.05</code>.</li>
+  <li><strong><code>mAP@0.50</code>:</strong> Detection accuracy at standard IoU &ge; 0.50.</li>
+  <li><strong>Indian Road Category Metrics:</strong> Per-class AP@0.50 breakdown reported for key traffic classes including <code>Truck_AP50</code>, <code>Tempo_AP50</code>, and <code>Motorcycle_AP50</code>.</li>
+</ul>
+
+<h3>Public vs. Private Evaluation Split</h3>
+<ul>
+  <li><strong>Public Leaderboard (40% Split — 160 Frames):</strong> Displayed live on EvalAI immediately upon submission so teams can benchmark progress.</li>
+  <li><strong>Private Shortlist Split (100% Split — All 400 Frames):</strong> Retained confidentially by the ARAI Technical Committee to prevent leaderboard probing/overfitting. Final invitation to the Top 20 Offline Finals is determined strictly on the 100% Private Split.</li>
+</ul>
+
+<h3>Class Name Normalization</h3>
+<p>
+  To ensure fair scoring, the evaluator automatically normalizes minor naming variations (e.g., <code>auto_rickshaw</code> &rarr; <code>autorickshaw</code>, <code>pedestrian</code> &rarr; <code>person</code>, <code>two_wheeler</code> &rarr; <code>motorcycle</code>, <code>traffic_sign</code> &rarr; <code>traffic sign</code>, <code>traffic_light</code> &rarr; <code>traffic light</code>, <code>van</code> &rarr; <code>caravan</code>).
+</p>
